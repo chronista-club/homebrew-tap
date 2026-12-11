@@ -1,6 +1,6 @@
 cask "vantage-point" do
-  version "0.105.0"
-  sha256 "482ff605c3ef9828c77febc1331b3b7b4adfac86e26cd4e9fee0df197996f85b"
+  version "0.106.0"
+  sha256 "3b5d01425d1422a88e5ee9c4da6bbde1d27f9cbb40a5d97474af3436ec195125"
 
   url "https://github.com/chronista-club/vantage-point/releases/download/v#{version}/VantagePoint-#{version}-arm64.dmg"
   name "Vantage Point"
